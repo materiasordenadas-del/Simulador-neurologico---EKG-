@@ -1,0 +1,16 @@
+{
+  "name": "banco-ecg-reales",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node --check server.js",
+    "lint": "node --check server.js && node --check output/ECG_BANCO_INICIAL_REAL/viewer/app.js && node --check output/ECG_BANCO_INICIAL_REAL/viewer/topography-overlay.js && node --check output/ECG_BANCO_INICIAL_REAL/viewer/ecg-topography-medical-data.js",
+    "test": "node --test server.test.mjs"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

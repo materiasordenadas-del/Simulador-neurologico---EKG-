@@ -1,0 +1,5 @@
+{
+  "name": "Banco inicial de ECG reales",
+  "description": "Visor interactivo de electrocardiogramas reales de 12 derivaciones de PTB-XL con modo animado, monitor negro y capa educativa topográfica.",
+  "requestFramePermissions": []
+}
